@@ -1,0 +1,181 @@
+
+/* mainwindow */
+#MainWindow {
+        background-color: rgb(38, 38, 38);
+}
+
+#change_btn {
+	padding: 5px;
+	border: none;
+	width: 30px;
+	height: 30px;
+}
+
+#header_widget {
+        background-color: rgb(51, 51, 51);
+}
+
+#icon_only_widget {
+        background-color: rgb(31, 38, 45);
+	width: 50px;
+}
+
+#icon_only_widget QPushButton, QLabel {
+	height: 50px;
+	border: none;
+}
+
+#icon_only_widget QPushButton:hover {
+	background-color: rgba(86, 101, 115, 0.5);
+}
+
+#logo_label_1 {
+	padding: 5px;
+}
+
+#full_menu_widget {
+        background-color: rgb(31, 38, 45);
+}
+
+#full_menu_widget QPushButton {
+	border: none;
+	border-radius: 3px;
+	text-align: left;
+	padding: 8px 0 8px 15px;
+        color: rgb(153, 153, 153);
+}
+
+#full_menu_widget QPushButton:hover {
+        background-color: rgba(66, 77, 87, 0.5);
+}
+
+#full_menu_widget QPushButton:checked {
+        color: rgb(255, 255, 255);
+}
+
+#logo_label_2 {
+	padding: 0px;
+        color: rgb(38, 38, 38);
+}
+
+#search_btn {
+	border: none;
+}
+
+
+
+#client_title,
+#product_title,
+#facturation_title {
+
+    color: rgb(255, 255, 255);
+
+}
+
+
+#toggleThemeButton {
+    background: transparent; /* Set the background of the button to transparent */
+    border: none; /* Remove the border */
+}
+
+#toggleThemeButton:hover {
+    background: transparent; /* Set the background to transparent on hover */
+}
+
+#toggleThemeButton:pressed {
+    background: transparent; /* Set the background to transparent when the button is pressed */
+}
+
+
+/* COMBO BOX ###################################################### */
+
+QComboBox {
+        border: 1px solid #ced4da;
+        border-radius: 4px;
+        padding-left: 10px;
+        color: rgb(255, 255, 255);
+        background-color: rgb(38, 38, 38);
+}
+
+
+
+QComboBox::drop-down{
+        border: 0px
+}
+
+
+QComboBox::down-arrow {
+
+        image: url(://icons/downcb.ico);
+        width: 15px;
+        height: 15px;
+        margin-right: 15px;
+}
+
+
+QComboBox::on {
+        border: 4px solid #c2dbfe;
+}
+
+
+QComboBox QListView {
+        font-size: 21px;
+        border: 1px solid rgba(0, 0, 0, 10%);
+        padding: 5px;
+        background-color: rgb(102, 102, 102);
+        outline: 0px;
+        color: rgb(255, 255, 255);
+}
+
+QComboBox QListView::item {
+        padding-left: 10px;
+        background-color: rgb(102, 102, 102);
+}
+
+QComboBox QListView::item:hover {
+        background-color: rgb(30, 144, 255);
+}
+
+QComboBox QListView::item:selected {
+        background-color: rgb(30, 144, 255);
+}
+
+
+#client_cin_txt,
+#client_nom_txt,
+#client_prenom_txt,
+#client_email_txt,
+#client_numero_txt,
+#client_region_txt,
+#client_ville_txt,
+#product_code_txt,
+#product_supplier_txt,
+#product_category_txt,
+#product_subcategory_txt,
+#product_name_txt,
+#product_quantity_txt,
+#product_description_txt,
+#product_price_txt {
+    color: rgb(255, 255, 255);
+}
+
+
+
+
+#client_cin,
+#client_nom,
+#client_prenom,
+#client_email,
+#client_numero,
+#client_region,
+#client_ville {
+        background: transparent;
+        border: none;
+        color: rgb(255, 255, 255);
+        border-bottom: 1px solid #717072;
+}
+
+
+
+
+
