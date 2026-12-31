@@ -1,2 +1,38 @@
-/.DS_Store
-/jsonfile.json
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local secrets and runtime messaging payload
+.env
+.env.*
+!.env.example
+jsonfile.json
+mail_for_qt.py
+!/scripts/mail_for_qt.py
+
+# Qt Creator and qmake
+*.pro.user
+*.pro.user.*
+.qmake.stash
+/Makefile
+/Makefile.*
+/debug/
+/release/
+/.qtc_clangd/
+
+# Build output
+/build/
+/cmake-build-*/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.app/
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
